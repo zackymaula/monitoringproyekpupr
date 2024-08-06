@@ -17,39 +17,19 @@
 
 					<ul class="nav nav-main">
 						<li>
-							<a class="nav-link" href="<?= base_url('beranda') ?>">
+							<a class="nav-link" href="<?= base_url($_SESSION['user']) ?>">
 								<i class="bx bx-home-alt" aria-hidden="true"></i>
 								<span>Beranda</span>
 							</a>
 						</li>
 
-						<li>
-							<a class="nav-link" href="<?= base_url('anggota') ?>">
+						<!-- <li>
+							<a class="nav-link" href="<?php //echo base_url('anggota') 
+														?>">
 								<i class="bx bx-user" aria-hidden="true"></i>
-								<span>Anggota</span>
+								<span>Proyek</span>
 							</a>
-						</li>
-
-						<li>
-							<a class="nav-link" href="<?= base_url('pinjaman') ?>">
-								<i class="bx bx-money-withdraw" aria-hidden="true"></i>
-								<span>Pinjaman</span>
-							</a>
-						</li>
-
-						<li>
-							<a class="nav-link" href="<?= base_url('angsuran') ?>">
-								<i class="bx bx-credit-card" aria-hidden="true"></i>
-								<span>Angsuran</span>
-							</a>
-						</li>
-
-						<li>
-							<a class="nav-link" href="<?= base_url('simpanan') ?>">
-								<i class="bx bx-wallet" aria-hidden="true"></i>
-								<span>Simpanan</span>
-							</a>
-						</li>
+						</li> -->
 
 					</ul>
 				</nav>

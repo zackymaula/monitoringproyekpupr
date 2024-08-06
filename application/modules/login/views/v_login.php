@@ -46,8 +46,8 @@
 	<section class="body-sign">
 		<div class="center-sign">
 
-			<a href="/" class="logo float-start">
-				<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_DPUPR_Kota_Kediri.png" height="70" alt="Porto Admin" />
+			<a href="#" class="logo float-start">
+				<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_DPUPR_Kota_Kediri.png" height="70" alt="Monitoring Proyek DPUPR" />
 			</a>
 
 			<div class="panel card-sign">
@@ -55,7 +55,8 @@
 					<h2 class="title text-uppercase font-weight m-0">Monitoring Proyek DPUPR</h2>
 				</div>
 				<div class="card-body">
-					<form action="<?php echo base_url('beranda') ?>" method="post">
+					<form action="#<?php //echo base_url('beranda') 
+									?>" method="post">
 						<div class="form-group mb-3">
 							<label>Username</label>
 							<div class="input-group">
@@ -83,6 +84,8 @@
 								<div class="checkbox-custom checkbox-default">
 									<input id="RememberMe" name="rememberme" type="checkbox" />
 									<label for="RememberMe">Remember Me</label>
+									<a href="<?php echo base_url('login/check/kadin') ?>">| Kadin</a>
+									<a href="<?php echo base_url('login/check/staf') ?>">| Staf Bidang</a>
 								</div>
 							</div>
 							<div class="col-sm-4 text-end">

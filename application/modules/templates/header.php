@@ -1,3 +1,9 @@
+<?php
+if ($_SESSION['user'] == '') {
+	redirect('login');
+}
+?>
+
 <!doctype html>
 <html class="fixed">
 
@@ -6,7 +12,7 @@
 	<!-- Basic -->
 	<meta charset="UTF-8">
 
-	<title>Simpan Pinjam DPUPR | <?= $title ?></title>
+	<title>Monitoring Proyek DPUPR | <?= $title ?></title>
 	<link rel="icon" type="image/x-icon" href="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png">
 
 	<meta name="keywords" content="Aplikasi Simpan Pinjam DPUPR" />
@@ -53,7 +59,7 @@
 		<header class="header">
 			<div class="logo-container">
 				<a href="#" class="logo">
-					<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_DPUPR_Kota_Kediri.png" width="75" height="35" alt="Porto Admin" /> APLIKASI SIMPAN PINJAM DPUPR
+					<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_DPUPR_Kota_Kediri.png" width="75" height="35" alt="Porto Admin" /> APLIKASI MONITORING PROYEK DPUPR
 				</a>
 
 				<div class="d-md-none toggle-sidebar-left" data-toggle-class="sidebar-left-opened" data-target="html" data-fire-event="sidebar-left-opened">
@@ -70,11 +76,11 @@
 				<div id="userbox" class="userbox">
 					<a href="#" data-bs-toggle="dropdown">
 						<figure class="profile-picture">
-							<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png" alt="Admin DPUPR" class="rounded-circle" data-lock-picture="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png" />
+							<img src="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png" alt="DPUPR" class="rounded-circle" data-lock-picture="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png" />
 						</figure>
 						<div class="profile-info" data-lock-name="John Doe" data-lock-email="johndoe@okler.com">
-							<span class="name">Admin DPUPR</span>
-							<span class="role">Administrator</span>
+							<span class="name"><?php echo $_SESSION['name']; ?></span>
+							<span class="role"><?php echo $_SESSION['role']; ?></span>
 						</div>
 
 						<i class="fa custom-caret"></i>
@@ -83,14 +89,8 @@
 					<div class="dropdown-menu">
 						<ul class="list-unstyled mb-2">
 							<li class="divider"></li>
-							<!-- <li>
-								<a role="menuitem" tabindex="-1" href="pages-user-profile.html"><i class="bx bx-user-circle"></i> My Profile</a>
-							</li>
 							<li>
-								<a role="menuitem" tabindex="-1" href="#" data-lock-screen="true"><i class="bx bx-lock"></i> Lock Screen</a>
-							</li> -->
-							<li>
-								<a role="menuitem" tabindex="-1" href="<?= base_url() ?>"><i class="bx bx-power-off"></i> Logout</a>
+								<a role="menuitem" tabindex="-1" href="<?= base_url('login/logout') ?>"><i class="bx bx-power-off"></i> Logout</a>
 							</li>
 						</ul>
 					</div>
