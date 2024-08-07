@@ -1,12 +1,3 @@
-<!-- <div class="row">
-    <div class="col-lg-12">
-        <h2>SELAMAT DATANG !</h2>
-        <h2><?php //echo $_SESSION['role']; 
-            ?></h2>
-        <h3>Aplikasi Monitoring Proyek DPUPR Kota Kediri</h3>
-    </div>
-</div> -->
-
 <div class="row">
     <div class="col-lg-4">
         <section class="card card-featured-left card-featured-primary mb-4">
@@ -105,6 +96,7 @@
                             <th>Nama Proyek</th>
                             <th>Bidang</th>
                             <th>Status</th>
+                            <th>Progres</th>
                             <th>Aksi</th>
                         </tr>
                     </thead>
@@ -113,17 +105,51 @@
                         //foreach ($anggota as $key) :
                         ?>
                         <tr>
-                            <td><?= $no++
-                                ?></td>
-                            <td><?= '' //$key->nomor_anggota
-                                ?></td>
-                            <td><?= '' //$key->nama
-                                ?></td>
-                            <td><?= '' //$key->alamat
-                                ?></td>
+                            <td><?= $no++ ?></td>
+                            <td>Proyek A</td>
+                            <td>Cipta Karya</td>
+                            <td><span class="badge badge-success">SELESAI</span></td>
                             <td>
-                                <button href="#DETAIL<?= '' //$key->id_siswa 
-                                                        ?>" class="mb-1 mt-1 me-1 modal-basic btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i> Detail</button>
+                                <div class="progress progress-xl progress-half-rounded m-0 mt-1 light">
+                                    <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 100%;">
+                                        100%
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><?= $no++ ?></td>
+                            <td>Proyek B</td>
+                            <td>Sumber Daya Air</td>
+                            <td><span class="badge badge-warning">ON PROGRESS</span></td>
+                            <td>
+                                <div class="progress progress-xl progress-half-rounded m-0 mt-1 light">
+                                    <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 30%;">
+                                        30%
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><?= $no++ ?></td>
+                            <td>Proyek C</td>
+                            <td>Bina Marga</td>
+                            <td><span class="badge badge-warning">ON PROGRESS</span></td>
+                            <td>
+                                <div class="progress progress-xl progress-half-rounded m-0 mt-1 light">
+                                    <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 70%;">
+                                        70%
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
                             </td>
                         </tr>
                         <?php //endforeach
