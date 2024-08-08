@@ -27,6 +27,9 @@
 		<script src="<?= base_url('assets/template') ?>/vendor/datatables/extras/TableTools/JSZip-2.5.0/jszip.min.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/datatables/extras/TableTools/pdfmake-0.1.32/pdfmake.min.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/datatables/extras/TableTools/pdfmake-0.1.32/vfs_fonts.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/jquery-appear/jquery.appear.js"></script>
+		<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/gmaps/gmaps.js"></script>
 
 
 		<!-- Theme Base, Components and Settings -->
@@ -44,6 +47,7 @@
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.default.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.row.with.details.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.tabletools.js"></script>
+		<script src="<?= base_url('assets/template') ?>/js/examples/examples.timeline.js"></script>
 
 		</body>
 
