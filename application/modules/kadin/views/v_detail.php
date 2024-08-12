@@ -14,6 +14,13 @@
                     </div>
 
                     <div class="form-group row pb-3">
+                        <label class="col-sm-3 control-label text-sm-end pt-2" for="textareaAutosize"><b>Lokasi</b></label>
+                        <div class="col-sm-6">
+                            <textarea class="form-control" rows="3" id="textareaAutosize" data-plugin-textarea-autosize readonly="readonly">Kota Kediri</textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>Bidang</b></label>
                         <div class="col-sm-6">
                             <input type="text" name="tgl_pinjaman" class="form-control" readonly="readonly" value="Cipta Karya">
@@ -24,6 +31,22 @@
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>PIC</b></label>
                         <div class="col-sm-6">
                             <input type="text" name="tgl_pinjaman" class="form-control" readonly="readonly" value="Anonim">
+                        </div>
+                    </div>
+
+                    <div class="form-group row pb-3">
+                        <label class="col-sm-3 control-label text-sm-end pt-2"><b>Periode</b></label>
+                        <div class="col-sm-6">
+                            <div class="input-daterange input-group">
+                                <span class="input-group-text">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </span>
+                                <input type="text" class="form-control" name="start" readonly="readonly" value="01/01/2024">
+                                <span class="input-group-text border-start-0 border-end-0 rounded-0">
+                                    <b>s/d</b>
+                                </span>
+                                <input type="text" class="form-control" name="end" readonly="readonly" value="01/12/2024">
+                            </div>
                         </div>
                     </div>
 
@@ -159,116 +182,31 @@
 
 <div class="timeline">
     <div class="tm-body">
-        <div class="tm-title">
-            <h5 class="m-0 pt-2 pb-2 text-dark font-weight-semibold text-uppercase">November 2023</h5>
-        </div>
+        <!-- <div class="tm-title">
+            <h5 class="m-0 pt-2 pb-2 text-dark font-weight-semibold text-uppercase">September 2023</h5>
+        </div> -->
         <ol class="tm-items">
-            <li>
-                <div class="tm-info">
-                    <div class="tm-icon"><i class="fas fa-star"></i></div>
-                    <time class="tm-datetime" datetime="2023-11-22 19:13">
-                        <div class="tm-datetime-date">7 months ago</div>
-                        <div class="tm-datetime-time">07:13 PM</div>
-                    </time>
-                </div>
-                <div class="tm-box appear-animation" data-appear-animation="fadeInRight" data-appear-animation-delay="100">
-                    <p>
-                        It's awesome when we find a good solution for our projects, Porto Admin is <span class="text-primary">#awesome</span>
-                    </p>
-                    <div class="tm-meta">
-                        <span>
-                            <i class="bx bx-user-circle"></i> By <a href="#">John Doe</a>
-                        </span>
-                        <span>
-                            <i class="fas fa-tag"></i> <a href="#">Porto</a>, <a href="#">Awesome</a>
-                        </span>
-                        <span>
-                            <i class="fas fa-comments"></i> <a href="#">5652 Comments</a>
-                        </span>
-                    </div>
-                </div>
-            </li>
-            <li>
-                <div class="tm-info">
-                    <div class="tm-icon"><i class="fas fa-thumbs-up"></i></div>
-                    <time class="tm-datetime" datetime="2023-11-19 18:13">
-                        <div class="tm-datetime-date">7 months ago</div>
-                        <div class="tm-datetime-time">06:13 PM</div>
-                    </time>
-                </div>
-                <div class="tm-box appear-animation" data-appear-animation="fadeInRight" data-appear-animation-delay="250">
-                    <p>
-                        What is your biggest developer pain point?
-                    </p>
-                </div>
-            </li>
             <li>
                 <div class="tm-info">
                     <div class="tm-icon"><i class="fas fa-map-marker-alt"></i></div>
-                    <time class="tm-datetime" datetime="2023-11-14 17:25">
-                        <div class="tm-datetime-date">7 months ago</div>
-                        <div class="tm-datetime-time">05:25 PM</div>
-                    </time>
-                </div>
-                <div class="tm-box appear-animation" data-appear-animation="fadeInRight" data-appear-animation-delay="400">
-                    <p>
-                        <a href="#">John Doe</a> is reading a book at <span class="text-primary">New York Public Library</span>
-                    </p>
-                    <blockquote class="primary">
-                        <p>Learn from yesterday, live for today, hope for tomorrow. The important thing is not to stop questioning.</p>
-                        <small>A. Einstein,
-                            <cite title="Brainyquote">Brainyquote</cite>
-                        </small>
-                    </blockquote>
-                    <div id="gmap-checkin-example" class="mb-3" style="height: 250px; width: 100%;"></div>
-                    <div class="tm-meta">
-                        <span>
-                            <i class="bx bx-user-circle"></i> By <a href="#">John Doe</a>
-                        </span>
-                        <span>
-                            <i class="fas fa-comments"></i> <a href="#">9 Comments</a>
-                        </span>
-                    </div>
-                </div>
-            </li>
-        </ol>
-        <div class="tm-title">
-            <h5 class="m-0 pt-2 pb-2 text-dark font-weight-semibold text-uppercase">September 2023</h5>
-        </div>
-        <ol class="tm-items">
-            <li>
-                <div class="tm-info">
-                    <div class="tm-icon"><i class="fas fa-heart"></i></div>
                     <time class="tm-datetime" datetime="2023-09-08 16:13">
-                        <div class="tm-datetime-date">9 months ago</div>
-                        <div class="tm-datetime-time">04:13 PM</div>
+                        <div class="tm-datetime-date">1 Januari 2024</div>
+                        <div class="tm-datetime-time">0%</div>
                     </time>
                 </div>
                 <div class="tm-box appear-animation" data-appear-animation="fadeInRight">
-                    <p>
+                    <!-- <p>
                         Checkout! How cool is that!
-                    </p>
+                    </p> -->
                     <div class="thumbnail-gallery">
                         <a class="img-thumbnail" href="<?= base_url('assets/foto-progres') ?>/progresA-1.png">
-                            <img width="215" src="<?= base_url('assets/foto-progres') ?>/progresA-1.png">
-                            <span class="zoom">
-                                <i class="bx bx-search"></i>
-                            </span>
-                        </a>
-                        <a class="img-thumbnail" href="<?= base_url('assets/foto-progres') ?>/progresA-2.png">
-                            <img width="215" src="<?= base_url('assets/foto-progres') ?>/progresA-2.png">
-                            <span class="zoom">
-                                <i class="bx bx-search"></i>
-                            </span>
-                        </a>
-                        <a class="img-thumbnail" href="<?= base_url('assets/foto-progres') ?>/progresA-3.png">
-                            <img width="215" src="<?= base_url('assets/foto-progres') ?>/progresA-3.png">
+                            <img width="500" src="<?= base_url('assets/foto-progres') ?>/progresA-1.png">
                             <span class="zoom">
                                 <i class="bx bx-search"></i>
                             </span>
                         </a>
                     </div>
-                    <div class="tm-meta">
+                    <!-- <div class="tm-meta">
                         <span>
                             <i class="bx bx-user-circle"></i> By <a href="#">John Doe</a>
                         </span>
@@ -278,34 +216,47 @@
                         <span>
                             <i class="fas fa-comments"></i> <a href="#">12 Comments</a>
                         </span>
-                    </div>
+                    </div> -->
                 </div>
             </li>
+
             <li>
                 <div class="tm-info">
-                    <div class="tm-icon"><i class="fas fa-video"></i></div>
-                    <time class="tm-datetime" datetime="2023-09-08 11:26">
-                        <div class="tm-datetime-date">9 months ago</div>
-                        <div class="tm-datetime-time">11:26 AM</div>
+                    <div class="tm-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <time class="tm-datetime" datetime="2023-09-08 16:13">
+                        <div class="tm-datetime-date">1 Juni 2024</div>
+                        <div class="tm-datetime-time">50%</div>
                     </time>
                 </div>
                 <div class="tm-box appear-animation" data-appear-animation="fadeInRight">
-                    <p>
-                        Google Fonts gives you access to over 600 web fonts!
-                    </p>
-                    <div class="ratio ratio-16x9">
-                        <iframe class="embed-responsive-item" src="//player.vimeo.com/video/67957799"></iframe>
+                    <div class="thumbnail-gallery">
+                        <a class="img-thumbnail" href="<?= base_url('assets/foto-progres') ?>/progresA-2.png">
+                            <img width="500" src="<?= base_url('assets/foto-progres') ?>/progresA-2.png">
+                            <span class="zoom">
+                                <i class="bx bx-search"></i>
+                            </span>
+                        </a>
                     </div>
-                    <div class="tm-meta">
-                        <span>
-                            <i class="bx bx-user-circle"></i> By <a href="#">John Doe</a>
-                        </span>
-                        <span>
-                            <i class="fas fa-thumbs-up"></i> 122 Likes
-                        </span>
-                        <span>
-                            <i class="fas fa-comments"></i> <a href="#">3 Comments</a>
-                        </span>
+                </div>
+            </li>
+
+
+            <li>
+                <div class="tm-info">
+                    <div class="tm-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <time class="tm-datetime" datetime="2023-09-08 16:13">
+                        <div class="tm-datetime-date">1 Desember 2024</div>
+                        <div class="tm-datetime-time">100%</div>
+                    </time>
+                </div>
+                <div class="tm-box appear-animation" data-appear-animation="fadeInRight">
+                    <div class="thumbnail-gallery">
+                        <a class="img-thumbnail" href="<?= base_url('assets/foto-progres') ?>/progresA-3.png">
+                            <img width="500" src="<?= base_url('assets/foto-progres') ?>/progresA-3.png">
+                            <span class="zoom">
+                                <i class="bx bx-search"></i>
+                            </span>
+                        </a>
                     </div>
                 </div>
             </li>
