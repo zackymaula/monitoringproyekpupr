@@ -96,7 +96,7 @@
                             <th>Nama Proyek</th>
                             <th>Bidang</th>
                             <th>Status</th>
-                            <th>Progres</th>
+                            <th style="width: 30%;">Progres</th>
                             <th>Aksi</th>
                         </tr>
                     </thead>
@@ -117,7 +117,7 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
                             </td>
                         </tr>
                         <tr>
@@ -133,7 +133,7 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
                             </td>
                         </tr>
                         <tr>
@@ -149,7 +149,7 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
+                                <a href="<?= base_url('kadin/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> Detail</a>
                             </td>
                         </tr>
                         <?php //endforeach

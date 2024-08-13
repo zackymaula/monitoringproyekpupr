@@ -54,21 +54,21 @@
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>Dokumen Perencanaan</b></label>
                         <div class="col-sm-6">
                             <!-- <input type="text" name="tgl_pinjaman" class="form-control" readonly="readonly" value=".pdf"> -->
-                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"></a> <!-- width:42px; -->
+                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"> Dokumen Perencanaan.pdf</a> <!-- width:42px; -->
                         </div>
                     </div>
 
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>Dokumen Fisik</b></label>
                         <div class="col-sm-6">
-                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"></a>
+                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"> Dokumen Fisik.pdf</a>
                         </div>
                     </div>
 
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>Dokumen Pengawasan</b></label>
                         <div class="col-sm-6">
-                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"></a>
+                            <a href="<?= base_url('assets/dokumen') ?>/contoh-file.pdf" target="_blank"><img src="<?= base_url('assets/img') ?>/icon-pdf.png" alt="HTML tutorial" style="height:30px;"> Dokumen Pengawasan.pdf</a>
                         </div>
                     </div>
 

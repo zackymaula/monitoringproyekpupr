@@ -10,7 +10,17 @@ class Staf extends CI_Controller
 
         $this->load->view('../../templates/header', $data);
         $this->load->view('../../templates/sidebar', $data);
-        $this->load->view('v_staf');
+        $this->load->view('v_beranda');
+        $this->load->view('../../templates/footer');
+    }
+    
+    public function detail()
+    {
+        $data['title'] = 'Detail Proyek';
+
+        $this->load->view('../../templates/header', $data);
+        $this->load->view('../../templates/sidebar', $data);
+        $this->load->view('v_proyek_detail');
         $this->load->view('../../templates/footer');
     }
 }
