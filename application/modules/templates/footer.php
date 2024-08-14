@@ -32,6 +32,10 @@
 		<script src="<?= base_url('assets/template') ?>/vendor/gmaps/gmaps.js"></script>
 
 
+		<!-- Specific Page Vendor -->
+		<script src="<?= base_url('assets/template') ?>/vendor/autosize/autosize.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-fileupload/bootstrap-fileupload.min.js"></script>
+
 		<!-- Theme Base, Components and Settings -->
 		<script src="<?= base_url('assets/template') ?>/js/theme.js"></script>
 

@@ -7,7 +7,7 @@
             <header class="card-header">
                 <h2 class="card-title">List Proyek</h2>
 				<br>
-				<a href="<?= base_url('staf/tambah_proyek') ?>" class="btn btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Protek"><i class="fas fa-plus"></i> Tambah Proyek</a>
+				<a href="<?= base_url('staf/proyek/tambah') ?>" class="btn btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Protek"><i class="fas fa-plus"></i> Tambah Proyek</a>
 			</header>
             <div class="card-body">
 

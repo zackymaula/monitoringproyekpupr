@@ -33,6 +33,7 @@ if ($_SESSION['user'] == '') {
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/boxicons/css/boxicons.min.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/magnific-popup/magnific-popup.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-datepicker/css/bootstrap-datepicker3.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-fileupload/bootstrap-fileupload.min.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/select2/css/select2.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/select2-bootstrap-theme/select2-bootstrap.min.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/pnotify/pnotify.custom.css" />
