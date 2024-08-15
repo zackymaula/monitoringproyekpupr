@@ -33,9 +33,18 @@ if ($_SESSION['user'] == '') {
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/boxicons/css/boxicons.min.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/magnific-popup/magnific-popup.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-datepicker/css/bootstrap-datepicker3.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/jquery-ui/jquery-ui.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/jquery-ui/jquery-ui.theme.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-fileupload/bootstrap-fileupload.min.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/select2/css/select2.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/select2-bootstrap-theme/select2-bootstrap.min.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-multiselect/css/bootstrap-multiselect.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-tagsinput/bootstrap-tagsinput.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-timepicker/css/bootstrap-timepicker.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/dropzone/basic.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/dropzone/dropzone.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/bootstrap-markdown/css/bootstrap-markdown.min.css" />
+	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/summernote/summernote-bs4.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/pnotify/pnotify.custom.css" />
 	<link rel="stylesheet" href="<?= base_url('assets/template') ?>/vendor/datatables/media/css/dataTables.bootstrap5.css" />
 

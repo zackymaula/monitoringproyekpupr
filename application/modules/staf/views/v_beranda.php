@@ -40,7 +40,7 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
+                                <a href="<?= base_url('staf/proyek/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
                             </td>
                         </tr>
                         <tr>
@@ -56,9 +56,9 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES</a>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
+                                <a href="<?= base_url('staf/proyek/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
+                                <a href="<?= base_url('staf/progres/tambah') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES</a>
+                                <a href="<?= base_url('staf/proyek/edit') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
                             </td>
                         </tr>
                         <tr>
@@ -74,9 +74,9 @@
                                 </div>
                             </td>
                             <td>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES</a>
-                                <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
+                                <a href="<?= base_url('staf/proyek/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class="fa-regular fa-eye"></i> DETAIL</a>
+                                <a href="<?= base_url('staf/progres/tambah') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES</a>
+                                <a href="<?= base_url('staf/proyek/edit') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
                             </td>
                         </tr>
                         <?php //endforeach

@@ -15,6 +15,20 @@
 		<script src="<?= base_url('assets/template') ?>/vendor/jquery-placeholder/jquery.placeholder.js"></script>
 
 		<!-- Specific Page Vendor -->
+		<script src="<?= base_url('assets/template') ?>/vendor/jquery-ui/jquery-ui.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/jqueryui-touch-punch/jquery.ui.touch-punch.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-multiselect/js/bootstrap-multiselect.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/jquery-maskedinput/jquery.maskedinput.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-tagsinput/bootstrap-tagsinput.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-timepicker/js/bootstrap-timepicker.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/fuelux/js/spinner.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/dropzone/dropzone.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-markdown/js/markdown.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-markdown/js/to-markdown.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-markdown/js/bootstrap-markdown.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/summernote/summernote-bs4.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/bootstrap-maxlength/bootstrap-maxlength.js"></script>
+		<script src="<?= base_url('assets/template') ?>/vendor/ios7-switch/ios7-switch.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/jquery-validation/jquery.validate.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/select2/js/select2.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/pnotify/pnotify.custom.js"></script>
@@ -52,6 +66,7 @@
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.row.with.details.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.tabletools.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.timeline.js"></script>
+		<script src="<?= base_url('assets/template') ?>/js/examples/examples.advanced.form.js"></script>
 
 		</body>
 

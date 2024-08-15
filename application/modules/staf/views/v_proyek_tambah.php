@@ -1,6 +1,6 @@
 <div class="row">
     <div class="col-lg-12">
-        <form id="form" action="<?= base_url('anggota/tambah_aksi') ?>" class="form-horizontal" method="POST" onsubmit="return confirm('Yakin untuk menyimpan data?');">
+        <form id="form" action="#" class="form-horizontal" method="POST" onsubmit="return confirm('Yakin untuk menyimpan data?');">
             <section class="card card-primary">
                 <header class="card-header">
                     <h2 class="card-title"><?= $title ?></h2>
@@ -24,7 +24,13 @@
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2"><b>Bidang</b> <span class="required">*</span></label>
                         <div class="col-sm-6">
-                            <input type="text" name="tgl_pinjaman" class="form-control" required>
+                            <select class="form-control mb-3">
+                                <option>Cipta Karya</option>
+                                <option>Sumber Daya Air</option>
+                                <option>Bina Marga</option>
+                                <option>Tata Ruang</option>
+                                <option>Sekretariat</option>
+                            </select>
                         </div>
                     </div>
 
@@ -61,11 +67,11 @@
                                         <span class="fileupload-preview"></span>
                                     </div>
                                     <span class="btn btn-default btn-file">
-                                        <span class="fileupload-exists">Change</span>
-                                        <span class="fileupload-new">Select file</span>
+                                        <span class="fileupload-exists">Ganti</span>
+                                        <span class="fileupload-new">Pilih file</span>
                                         <input type="file" required/>
                                     </span>
-                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Remove</a>
+                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Hapus</a>
                                 </div>
                             </div>
                         </div>
@@ -81,11 +87,11 @@
                                         <span class="fileupload-preview"></span>
                                     </div>
                                     <span class="btn btn-default btn-file">
-                                        <span class="fileupload-exists">Change</span>
-                                        <span class="fileupload-new">Select file</span>
+                                        <span class="fileupload-exists">Ganti</span>
+                                        <span class="fileupload-new">Pilih file</span>
                                         <input type="file" required/>
                                     </span>
-                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Remove</a>
+                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Hapus</a>
                                 </div>
                             </div>    
                         </div>
@@ -101,11 +107,11 @@
                                         <span class="fileupload-preview"></span>
                                     </div>
                                     <span class="btn btn-default btn-file">
-                                        <span class="fileupload-exists">Change</span>
-                                        <span class="fileupload-new">Select file</span>
+                                        <span class="fileupload-exists">Ganti</span>
+                                        <span class="fileupload-new">Pilih file</span>
                                         <input type="file" required/>
                                     </span>
-                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Remove</a>
+                                    <a href="#" class="btn btn-default fileupload-exists" data-dismiss="fileupload">Hapus</a>
                                 </div>
                             </div>
                         </div>

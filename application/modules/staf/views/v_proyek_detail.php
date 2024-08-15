@@ -160,8 +160,8 @@
                                 <i class="bx bx-search"></i>
                             </span>
                         </a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Progres"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
+                        <!-- <a href="<? //base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Progres"><i class="fa-solid fa-pen-to-square"></i> EDIT</a> -->
+                        <a href="#DELETEPROGRES" class="mb-1 mt-1 me-1 modal-basic btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
                     </div>
                 </div>
             </li>
@@ -182,8 +182,7 @@
                                 <i class="bx bx-search"></i>
                             </span>
                         </a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Progres"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
+                        <a href="#DELETEPROGRES" class="mb-1 mt-1 me-1 modal-basic btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
                     </div>
                 </div>
             </li>
@@ -205,8 +204,7 @@
                                 <i class="bx bx-search"></i>
                             </span>
                         </a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Progres"><i class="fa-solid fa-pen-to-square"></i> EDIT</a>
-                        <a href="<?= base_url('staf/detail') ?>" class="mb-1 mt-1 me-1 btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
+                        <a href="#DELETEPROGRES" class="mb-1 mt-1 me-1 modal-basic btn btn-xs btn-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Progres"><i class="fa-solid fa-delete-left"></i> HAPUS</a>
                     </div>
                 </div>
             </li>
@@ -216,10 +214,77 @@
 
 <section class="card">
     <div class="card-body">
-        <a href="<?= base_url('staf/detail') ?>" class="btn btn-primary w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES PROYEK</a>
+        <a href="<?= base_url('staf/progres/tambah') ?>" class="btn btn-primary w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Tambah Progres Proyek"><i class="fa-solid fa-square-plus"></i> TAMBAH PROGRES PROYEK</a>
         <br><br>
-        <a href="<?= base_url('staf/detail') ?>" class="btn btn-warning w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Proyek"><i class="fa-solid fa-pen-to-square"></i> EDIT PROYEK</a>
+        <a href="<?= base_url('staf/proyek/edit') ?>" class="btn btn-warning w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit Proyek"><i class="fa-solid fa-pen-to-square"></i> EDIT PROYEK</a>
         <br><br>
-        <a href="<?= base_url('staf/detail') ?>" class="btn btn-danger w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Proyek"><i class="fa-solid fa-delete-left"></i> HAPUS PROYEK</a>
+        <a href="#DELETEPROYEK" class="mb-1 mt-1 me-1 modal-basic btn btn-danger w-100" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus Proyek"><i class="fa-solid fa-delete-left"></i> HAPUS PROYEK</a>
+        
     </div>
 </section>
+
+
+<!-- DELETE PROYEK -->
+
+<?php //foreach ($siswa as $key) : ?>
+	<div id="DELETEPROYEK" class="modal-block modal-header-color modal-block-danger mfp-hide">
+		<form class="form-horizontal">
+			<section class="card">
+				<header class="card-header">
+					<h2 class="card-title">Hapus Proyek dan Semua Progres</h2>
+				</header>
+				<div class="card-body">
+					<div class="modal-wrapper">
+                        <div class="form-group row pb-3">
+                            <label class="col-sm-3 control-label text-sm-end pt-2"><b>Nama Proyek</b></label>
+                            <div class="col-sm-9">
+                                <input type="text" name="" class="form-control" readonly="readonly" value="Proyek A">
+                            </div>
+                        </div>
+					</div>
+				</div>
+				<footer class="card-footer">
+					<div class="row">
+						<div class="col-md-12 text-end">
+							<button type="submit" class="btn btn-danger">Hapus</button>
+							<button type="reset" class="btn btn-default modal-dismiss">Tutup</button>
+						</div>
+					</div>
+				</footer>
+			</section>
+		</form>
+	</div>
+<?php //endforeach ?>
+
+
+<!-- DELETE PROGRESSSS -->
+
+<?php //foreach ($siswa as $key) : ?>
+	<div id="DELETEPROGRES" class="modal-block modal-header-color modal-block-danger mfp-hide">
+		<form class="form-horizontal">
+			<section class="card">
+				<header class="card-header">
+					<h2 class="card-title">Hapus Progres</h2>
+				</header>
+				<div class="card-body">
+					<div class="modal-wrapper">
+                        <div class="form-group row pb-3">
+                            <label class="col-sm-3 control-label text-sm-end pt-2"><b>Progres ke</b> -</label>
+                            <div class="col-sm-9">
+                                <input type="text" name="" class="form-control" readonly="readonly" value="70 %">
+                            </div>
+                        </div>
+					</div>
+				</div>
+				<footer class="card-footer">
+					<div class="row">
+						<div class="col-md-12 text-end">
+							<button type="submit" class="btn btn-danger">Hapus</button>
+							<button type="reset" class="btn btn-default modal-dismiss">Tutup</button>
+						</div>
+					</div>
+				</footer>
+			</section>
+		</form>
+	</div>
+<?php //endforeach ?>
